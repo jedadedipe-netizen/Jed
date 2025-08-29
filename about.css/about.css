@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+
+<head></head>
+
+<body>
+      <p>an alert will appear here</p>
+      <script>
+         setTimeout(function  () {
+            alert("hello there");
+         }, 3000);
+    </script>
+</body>
+
+</html>
